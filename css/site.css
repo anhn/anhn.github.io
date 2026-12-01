@@ -200,3 +200,17 @@ footer.site .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:
 .glance .stat{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:8px}
 .glance .stat b{font-family:var(--display);font-size:1.5rem;font-variant-numeric:tabular-nums}
 .glance .note{font-family:var(--mono);font-size:.74rem;color:var(--muted)}
+
+/* press */
+.press{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;padding-block:22px;border-bottom:1px solid var(--line);align-items:start}
+.press .yr{font-family:var(--mono);font-size:.8rem;color:var(--muted);display:grid;gap:6px;justify-items:start}
+.press .chip{--c:var(--ink);--soft:var(--line)}
+.press-body{display:grid;gap:12px;max-width:72ch}
+.press-body p{color:var(--muted)}
+.press-body blockquote{margin:0;padding-left:16px;border-left:3px solid var(--ink);font-style:italic;font-size:1.1rem}
+.press-body details{border-top:1px dashed var(--line);padding-top:10px}
+.press-body summary{cursor:pointer;font-family:var(--mono);font-size:.88rem}
+.press-body details[open] summary{margin-bottom:10px}
+.press-body details > *:not(summary){margin-top:10px}
+.press-body .more{margin-top:0}
+@media (max-width:640px){.press{grid-template-columns:1fr;gap:8px}}
