@@ -302,3 +302,8 @@ section.part.alt .book-card,section.part.alt .cards li{background:var(--bg)}
 .mini dt{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:3px}
 .mini dd{margin:0;min-width:0}
 .note{font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+
+/* talk slides link */
+.slides{display:inline-block;margin-left:6px;font-family:var(--mono);font-size:.74rem;padding:2px 8px;border:1px solid var(--line);border-radius:2px;text-decoration:none;color:var(--research);white-space:nowrap}
+.slides::before{content:"↓ "}
+.slides:hover{border-color:var(--research)}
